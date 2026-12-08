@@ -25,7 +25,6 @@ A continuación enlisto los proyectos públicos disponibles en mi cuenta de GitH
 * **[Resgistro](https://github.com/AsegDBA/Resgistro)** — Sistema básico para el registro de alumnos.
 * **[AppWeb](https://github.com/AsegDBA/AppWeb)** (`JavaScript`) — Proyecto de aplicación web con *Server-Side Rendering* (SSR).
 
-> *Nota: Este repositorio (`AsegDBA`) funciona como índice central y espacio de enfoque en programación y administración de bases de datos.*
 
 ---
 
